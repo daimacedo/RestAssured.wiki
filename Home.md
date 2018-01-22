@@ -1,4 +1,4 @@
-Automação de API REST utilizando Java e RestAssured
+# Automação de API REST utilizando Java e RestAssured
 
 Cada vez mais estamos utilizando API's REST para fazer o meio de campo entre nossas aplicações e o servidor, então porque não automatizar essas tarefas de testes?
 
