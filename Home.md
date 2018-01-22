@@ -123,23 +123,78 @@ Response
 
 Agora sim vamos por a mão na massa:
 
+O nosso teste vai validar que:
+   - O status http retornado foi 200
+   - O respose foi retornado no formato JSON
+   - A chave "host" possui exatamente o valor "postman-echo.com",
+   - A chave "foo1" contém o valor "bar"
+
+1º Passo: Criar o método de teste que vai receber nosso bloco de instruções 
+
+```
+	@Test
+	public void Teste() {
+	
+	}
+```
+
+2º Passo: Definir nossa URI base para ser acessada
+```
+        @Test
+	public void Teste() {
+
+		String uriBase = "https://postman-echo.com/get";		
+	}
+```
+
+3º Passo: Como comentado acima, a nossa URI utiliza o protoloco HTTPS, para conseguirmos acessar uma URI https através do método, precisamos dizer para o nosso teste ignorar o uso do https e acessar a URI
+
+Nota: Todas as configurações que precisamos fazer antes de enviar o nosso request (GET) devem ser passadas no nosso método given().
+
+```
+        @Test
+	public void Teste() {
+
+		String uriBase = "https://postman-echo.com/get";
+		## **given()**
+## 			**.relaxedHTTPSValidation();**
+	}
+```
+4º Passo: Outra ponto que também comentamos anteriormente é que essa URI possui parametros, se você prestar atenção, vai percer que nossa String uriBase, não possui os parametros **foo1=bar1&foo2=bar2**, eles devem ser definidos também no nosso given()
+
+	@Test
+	public void Teste() {
+
+		String uriBase = "https://postman-echo.com/get";
+		given()
+			.relaxedHTTPSValidation()
+			## **.param("foo1", "bar1")**
+## 			**.param("foo2", "bar2");**
+
+	}
+
 Vou colocar aqui o método de teste completo e explicar o que cada parte do código faz
 
 ```  
        
-        @Test
+  	@Test
 	public void Teste() {
 
 		String uri = "https://postman-echo.com/get";
 		RestAssured.useRelaxedHTTPSValidation();
+		
 		given()
 			.param("foo1", "bar1")
 			.param("foo2", "bar2")
 		.when()
-			.get(uri).then().statusCode(200)
+			.get(uri)
+		.then()
+			.statusCode(200)
+			.contentType(ContentType.JSON)
 			.body("headers.host", is("postman-echo.com"))
 			.body("args.foo1", containsString("bar"));
-			
+		
+		
 	}
 ```
 
