@@ -125,7 +125,7 @@ Agora sim vamos por a mão na massa:
 
 O nosso teste vai validar que:
    - O status http retornado foi 200
-   - O respose foi retornado no formato JSON
+   - O response foi retornado no formato JSON
    - A chave "host" possui exatamente o valor "postman-echo.com",
    - A chave "foo1" contém o valor "bar"
 
@@ -203,7 +203,7 @@ Passo 6: No passo 5 enviamos o request para nossa URI e nesse momento temos o re
 			.get(uriBase)
 		.then()
 			.statusCode(200) // O status http retornado foi 200
-			.contentType(ContentType.JSON) // O respose foi retornado no formato JSON
+			.contentType(ContentType.JSON) // O response foi retornado no formato JSON
 			.body("headers.host", is("postman-echo.com")) // A chave "host" possui exatamente o valor "postman-echo.com"
 			.body("args.foo1", containsString("bar")); //A chave "foo1" contém o valor "bar"
 		
