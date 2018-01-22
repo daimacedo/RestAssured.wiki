@@ -209,26 +209,34 @@ Passo 6: No passo 5 enviamos o request para nossa URI e nesse momento temos o re
 	}
 
 
+Se pararmos para analisar as duas ultimas validações ```.body("headers.host", is("postman-echo.com"))``` e ```.body("args.foo1", containsString("bar"));``` vamos perceber que na primeira utilizamos a verificação is("postman-echo.com") que garante que o valor da chave **"headers.host"** é exatamente **"postman-echo.com"**
+e a segunda validação garante que a chave "args.foo1" possui a String "bar", o retorno exato da chave "args.foo1" foi "bar1", porém o metodo containsString valida que a o valor "bar1" possui a String "bar", sendo isso verdadeiro o teste passa.
 
-Vou colocar aqui o método de teste completo e explicar o que cada parte do código faz
+Vamos então rodar nosso Teste e verificar o resultado:
 
-```  
-       	@Test
-	public void Teste() {
+Botão Direito no método Teste() >> Run As >> Junit Test
 
-		String uri = "https://postman-echo.com/get";
-		
-		given()
-			.param("foo1", "bar1")
-			.param("foo2", "bar2")
-		.when()
-                        // Aqui estou dizendo que vou utilizar o método GET para acessar o endereço salvo na variavel uriBase
-			.get(uriBase);
-		
-		
-	}
+[[https://github.com/daimacedo/TestGifs/blob/master/runtest.gif]]
+Podemos ver que nosso teste ficou verde indicando que passou :)
+
+Agora para validarmos se ele realmente vai falhar se passarmos algo errado, vou alterar o trecho
+
+```.body("args.foo1", containsString("bar"));``` para ```.body("args.foo1", containsString("bar123")); ```
+
+E nosso teste vai ter que falhar, pois a chave **args.foo1 = bar1** e "bar1" não contém "bar123"
+
+[[https://github.com/daimacedo/TestGifs/blob/master/runtestfail.gif]]
+
+Falhou!
+
+E o motivo foi este: 
 ```
+java.lang.AssertionError: 1 expectation failed.
+JSON path args.foo1 doesn't match.
+Expected: a string containing "bar123"
+  Actual: bar1```
 
+Passamos a String "bar123" mas a String contida na chave args.foo1 é "bar1", logo nosso teste não passou. :)
 
 
 
