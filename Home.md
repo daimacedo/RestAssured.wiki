@@ -12,8 +12,21 @@ No final do post vou colocar alguns links sobre o POSTMAN e um "tutorial" legal 
 
 Dito isso, vamos ao que interessa:
 
+A primeira coisa que vamos precisar é configurar o ambiente para desenvolver os testes
 
+Essas são as ferramentas que vamos utilizar:
 
+- [Java JDK 7+](http://www.oracle.com/technetwork/pt/java/javase/downloads/jdk8-downloads-2133151.html)
+- [IDE Eclipse](http://www.eclipse.org/downloads/packages/eclipse-ide-java-ee-developers/oxygen2)
+- [Maven](https://maven.apache.org/download.cgi)
+
+Após ter baixado o eclipse e "instalado" o JDK e o Maven, vamos abrir nossa IDE e:
+
+- Criar um novo projeto Maven
+
+File > New > Project > Maven > Maven Project
+
+http://gph.is/2G1HFNg
 
 
 
