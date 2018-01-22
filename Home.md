@@ -26,7 +26,7 @@ Após ter baixado o eclipse e "instalado" o JDK e o Maven, vamos abrir nossa IDE
 
 File > New > Project > Maven > Maven Project
 
-![https://github.com/daimacedo/TestGifs/blob/master/newProject.gif](fdsafasdf)
+[[https://github.com/daimacedo/TestGifs/blob/master/newProject.gif]]
 
 
 
