@@ -29,7 +29,8 @@ File > New > Project > Maven > Maven Project
 [[https://github.com/daimacedo/TestGifs/blob/master/newProject.gif]]
 
 - Precisamos agora adicionar as dependencias abaixo no nosso arquivo POM.xml
-Nota: A últilma versão de cada dependencia pode ser encontrada [AQUI](https://mvnrepository.com/)
+
+Nota: A última versão de cada dependência pode ser encontrada [AQUI](https://mvnrepository.com/)
 ```
 <dependencies>
 	<dependency>
