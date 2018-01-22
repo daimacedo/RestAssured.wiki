@@ -156,8 +156,8 @@ Nota: Todas as configurações que precisamos fazer antes de enviar o nosso requ
 	public void Teste() {
 
 		String uriBase = "https://postman-echo.com/get";
-		## **given()**
-## 			**.relaxedHTTPSValidation();**
+		**given()**
+			**.relaxedHTTPSValidation();**
 	}
 ```
 4º Passo: Outra ponto que também comentamos anteriormente é que essa URI possui parametros, se você prestar atenção, vai percer que nossa String uriBase, não possui os parametros **foo1=bar1&foo2=bar2**, eles devem ser definidos também no nosso given()
@@ -168,8 +168,8 @@ Nota: Todas as configurações que precisamos fazer antes de enviar o nosso requ
 		String uriBase = "https://postman-echo.com/get";
 		given()
 			.relaxedHTTPSValidation()
-			## **.param("foo1", "bar1")**
-## 			**.param("foo2", "bar2");**
+			 **.param("foo1", "bar1")**
+			**.param("foo2", "bar2");**
 
 	}
 
