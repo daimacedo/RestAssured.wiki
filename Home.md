@@ -177,7 +177,7 @@ Nota: Todas as configurações que precisamos fazer antes de enviar o nosso requ
 Nota: O método when() é onde definimos a nossa ação propriamente - (Quando eu realizar um GET na uriBase) [...]
 
 ```
-given()
+                given()
 			.relaxedHTTPSValidation()
 			.param("foo1", "bar1")
 			.param("foo2", "bar2")
@@ -225,7 +225,7 @@ Agora para validarmos se ele realmente vai falhar se passarmos algo errado, vou 
 
 E nosso teste vai ter que falhar, pois a chave **args.foo1 = bar1** e "bar1" não contém "bar123"
 
-[[https://github.com/daimacedo/TestGifs/blob/master/runtestfail.gif]]
+[[https://github.com/daimacedo/TestGifs/blob/master/runtestfail1.gif]]
 
 Falhou!
 
@@ -237,6 +237,10 @@ Expected: a string containing "bar123"
   Actual: bar1```
 
 Passamos a String "bar123" mas a String contida na chave args.foo1 é "bar1", logo nosso teste não passou. :)
+
+Bem pessoal, é isso, esse é um teste simples dentro da infinidade de coisas que dá para fazer utilizando RestAssured.
+
+A parte que mais gosto da ferramenta é a possíbilidade de escrever os testes de API no formato BDD, deixa o código bem legivel e de fácil entendimento, permitindo que qualquer pessoa com conhecimento básico de Java crie testes rapidamente.
 
 
 
