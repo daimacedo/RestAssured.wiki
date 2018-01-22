@@ -123,20 +123,24 @@ Response
 
 Agora sim vamos por a mão na massa:
 
+Vou colocar aqui o método de teste completo e explicar o que cada parte do código faz
 
-A primeira coisas que precisamos fazer no nosso código Java é criar um novo método que vai rodar o nosso teste, então fica dessa forma:
-
-```
-        // A anotação @Test é uma tag do Junit que nos possibilita executar o teste e ter o retorno se o teste falhou ou passou
+```  
         @Test
 	public void Teste() {
+
+		String uri = "https://postman-echo.com/get";
+		RestAssured.useRelaxedHTTPSValidation();
+		given()
+			.param("foo1", "bar1")
+			.param("foo2", "bar2")
+		.when()
+			.get(uri).then().statusCode(200)
+			.body("headers.host", is("postman-echo.com"))
+			.body("args.foo1", containsString("bar"));
+			
 	}
 ```
-
-Depois disso precisamos definir nossa URI base (sem os parâmetros) para poder realizar o GET request
-
-```String uri = "https://postman-echo.com/get"; ```
-
 
 
 
