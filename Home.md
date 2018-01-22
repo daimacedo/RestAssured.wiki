@@ -225,7 +225,7 @@ Agora para validarmos se ele realmente vai falhar se passarmos algo errado, vou 
 
 ```.body("args.foo1", containsString("bar"));``` para ```.body("args.foo1", containsString("bar123")); ```
 
-E nosso teste vai ter que falhar, pois a chave **args.foo1 = bar1** e "bar1" não contém "bar123"
+E nosso teste vai ter que falhar, pois o valor da chave **args.foo1 é bar1** é **"bar1"** e **"bar1"** não contém "bar123"
 
 [[https://github.com/daimacedo/TestGifs/blob/master/runtestfail1.gif]]
 
