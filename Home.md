@@ -64,7 +64,7 @@ Nota: A última versão de cada dependência pode ser encontrada [AQUI](https://
 ```
 [[https://github.com/daimacedo/TestGifs/blob/master/addDepencdency.gif]]
 
-Agora dentro do packge ```br.com.automation.APIRest``` vamos criar uma classe java TestAPI
+Agora dentro do package ```br.com.automation.APIRest``` vamos criar uma classe java TestAPI
 
 
 
