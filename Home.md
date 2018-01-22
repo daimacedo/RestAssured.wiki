@@ -156,8 +156,8 @@ Nota: Todas as configurações que precisamos fazer antes de enviar o nosso requ
 	public void Teste() {
 
 		String uriBase = "https://postman-echo.com/get";
-		**given()**
-			**.relaxedHTTPSValidation();**
+		given()
+			.relaxedHTTPSValidation();
 	}
 ```
 4º Passo: Outra ponto que também comentamos anteriormente é que essa URI possui parametros, se você prestar atenção, vai percer que nossa String uriBase, não possui os parametros **foo1=bar1&foo2=bar2**, eles devem ser definidos também no nosso given()
@@ -168,31 +168,36 @@ Nota: Todas as configurações que precisamos fazer antes de enviar o nosso requ
 		String uriBase = "https://postman-echo.com/get";
 		given()
 			.relaxedHTTPSValidation()
-			 **.param("foo1", "bar1")**
-			**.param("foo2", "bar2");**
+			.param("foo1", "bar1")
+			.param("foo2", "bar2");
 
 	}
+
+5º Passo: Aqui já cuidamos de todos os pré requisitos para que o nosso request seja enviado, vamos então propriamente enviar a nossa requisição para o endereço definido:
+
+```
+given()
+			.relaxedHTTPSValidation()
+			.param("foo1", "bar1")
+			.param("foo2", "bar2")
+		.when()
+			.get(uriBase)
+```
 
 Vou colocar aqui o método de teste completo e explicar o que cada parte do código faz
 
 ```  
-       
-  	@Test
+       	@Test
 	public void Teste() {
 
 		String uri = "https://postman-echo.com/get";
-		RestAssured.useRelaxedHTTPSValidation();
 		
 		given()
 			.param("foo1", "bar1")
 			.param("foo2", "bar2")
 		.when()
-			.get(uri)
-		.then()
-			.statusCode(200)
-			.contentType(ContentType.JSON)
-			.body("headers.host", is("postman-echo.com"))
-			.body("args.foo1", containsString("bar"));
+                        // Aqui estou dizendo que vou utilizar o método GET para acessar o endereço salvo nessa //variavel uriBase
+			.get(uriBase);
 		
 		
 	}
