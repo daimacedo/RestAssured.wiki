@@ -74,7 +74,7 @@ import io.restassured.response.Response;
 import static org.hamcrest.Matchers.*;
 import org.junit.Test;
 ```
-
+[[https://github.com/daimacedo/TestGifs/blob/master/createClass.gif]]
 
 
 
