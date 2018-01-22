@@ -160,7 +160,7 @@ Nota: Todas as configurações que precisamos fazer antes de enviar o nosso requ
 			.relaxedHTTPSValidation();
 	}
 ```
-4º Passo: Outra ponto que também comentamos anteriormente é que essa URI possui parametros, se você prestar atenção, vai percer que nossa String uriBase, não possui os parametros **foo1=bar1&foo2=bar2**, eles devem ser definidos também no nosso given()
+4º Passo: Outra ponto que também comentamos anteriormente é que essa URI possui parametros, se você prestar atenção, vai perceber que nossa String uriBase, não possui os parametros **foo1=bar1&foo2=bar2**, eles devem ser definidos também no nosso given()
 
 	@Test
 	public void Teste() {
