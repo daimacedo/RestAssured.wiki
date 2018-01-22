@@ -6,7 +6,7 @@ Manualmente é possivel realizar testes em APIs REST utilizando o [POSTMAN](http
 
 Há também uma [extensão do google chrome](https://chrome.google.com/webstore/detail/postman/fhbjgbiflinjbdggehcddcbncdddomop) que possibilita os testes, mas nem todas as funcionalidades da aplicação estão disponiveis na extensão. (E ela está sendo descontinuada, por isso sugiro que utilize a aplicação)
 
-Há, o POSTMAN também possibilita que os testes de API sejam automatizados, mas a liberdade de criar e gerenciar seus casos de testes é bem mais restrito. Por isso vou mostrar como fazer isso utilizando Java + Junit + RestAssured
+Ah, o POSTMAN também possibilita que os testes de API sejam automatizados, mas a liberdade de criar e gerenciar seus casos de testes é bem mais restrito. Por isso vou mostrar como fazer isso utilizando Java + Junit + RestAssured
 
 No final do post vou colocar alguns links sobre o POSTMAN e um "tutorial" legal deles falando (e mostrando na prática) sobre automação utilizando a ferramenta (Em inglês).
 
