@@ -174,6 +174,7 @@ Nota: Todas as configurações que precisamos fazer antes de enviar o nosso requ
 	}
 
 5º Passo: Aqui já cuidamos de todos os pré requisitos para que o nosso request seja enviado, vamos então propriamente enviar a nossa requisição para o endereço definido:
+
 Nota: O método when() é onde definimos a nossa ação propriamente - (Quando eu realizar um GET na uriBase) [...]
 
 ```
