@@ -185,7 +185,7 @@ Nota: O método when() é onde definimos a nossa ação, GET no caso - (Quando e
 		.when()
 			.get(uriBase)
 ```
-Passo 6: No passo 5 enviamos o request para nossa URI e nesse momento temos o retorno dela, então (then()) queremos validar algumas informações que voltaram nesse response, aqui entra a parte de validações que citei lá em cima, que fariamos:
+Passo 6: No passo 5 enviamos o request para nossa URI e nesse momento temos o retorno dela, então (then()) queremos validar algumas informações que voltaram nesse response, aqui entra a parte de validações que citei lá em cima:
 
  
 
