@@ -133,7 +133,9 @@ A primeira coisas que precisamos fazer no nosso código Java é criar um novo m�
 	}
 ```
 
+Depois disso precisamos definir nossa URI base (sem os parâmetros) para poder realizar o GET request
 
+```String uri = "https://postman-echo.com/get"; ```
 
 
 
