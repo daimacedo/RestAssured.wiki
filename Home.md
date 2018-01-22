@@ -76,12 +76,22 @@ import org.junit.Test;
 ```
 [[https://github.com/daimacedo/TestGifs/blob/master/createClass.gif]]
 
+Para o nosso teste vamos utilizar uma API que o postman disponibiliza [aqui](https://docs.postman-echo.com/).
+
+Automatizaremos uma API de GET, mas nesse mesmo link tem várias outras APIs que podemos utilizar para brincar com os demais métodos HTTP. (GET,POST,PUT,DELETE,etc)
+
+URI: https://postman-echo.com/get?foo1=bar1&foo2=bar2
+
+Algumas premissas são importantes e devemos nos atentar a elas antes de iniciarmos nosso teste:
+
+1- Nosso request será feito através do método GET (Vamos recuperar os recursos existente no servidor)
+2- Essa URI possui parametros que são setados logo após o "?", esses parametros são **foo1=bar1&foo2=bar2**, onde "foo1" é nosso primeiro parametro com valor "bar1" e "foo2" é nosso segundo parametro com valor "bar2"
+3- Essa URI utiliza protoloco https (Hyper Text Transfer Protocol Secure)
 
 
+Bem, a primeira coisa que devemos fazer antes de colocar a mão no código é saber qual será o retorno dessa API (response, status http), para isso podemos utilizar o POSTMAN (ou até mesmo acessar a URI através do navegador web padrão)
 
-
-
-
+[[https://github.com/daimacedo/TestGifs/blob/master/getAPI.gif]]
 
 
 
@@ -109,3 +119,5 @@ http://blog.getpostman.com
 Writing tests in Postman
 http://blog.getpostman.com/2017/10/25/writing-tests-in-postman/
 
+Rest Status Code
+http://www.restapitutorial.com/httpstatuscodes.html
