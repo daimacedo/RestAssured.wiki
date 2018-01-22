@@ -62,7 +62,7 @@ Nota: A última versão de cada dependência pode ser encontrada [AQUI](https://
 	</dependency>
 </dependencies> 
 ```
-
+[[https://github.com/daimacedo/TestGifs/blob/master/addDepencdency.gif]]
 
 
 
