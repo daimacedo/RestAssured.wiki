@@ -121,10 +121,17 @@ Response
 }
 ```
 
+Agora sim vamos por a mão na massa:
 
 
+A primeira coisas que precisamos fazer no nosso código Java é criar um novo método que vai rodar o nosso teste, então fica dessa forma:
 
-
+```
+        // A anotação @Test é uma tag do Junit que nos possibilita executar o teste e ter o retorno se o teste falhou ou passou
+        @Test
+	public void Teste() {
+	}
+```
 
 
 
