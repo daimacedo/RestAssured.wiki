@@ -91,12 +91,35 @@ Algumas premissas são importantes e devemos nos atentar a elas antes de iniciar
 3- Essa URI utiliza protoloco https (Hyper Text Transfer Protocol Secure)
 
 
-Bem, a primeira coisa que devemos fazer antes de colocar a mão no código é saber qual será o retorno dessa API (response, status http), para isso podemos utilizar o POSTMAN (ou até mesmo acessar a URI através do navegador web padrão)
+Bem, a primeira coisa que devemos fazer antes de colocar a mão no código é saber qual será o retorno dessa API (response, status http), para isso podemos utilizar o POSTMAN (ou até mesmo acessar a URI através do navegador web padrão), exemplo abaixo:
 
 [[https://github.com/daimacedo/TestGifs/blob/master/getAPI.gif]]
 
+Nessa requisição temos informações importantes que precisaremos utilizar, por exemplo o response e o status code
 
+Status code = 200
 
+Response
+
+```{
+  "args": {
+    "foo1": "bar1",
+    "foo2": "bar2"
+  },
+  "headers": {
+    "host": "postman-echo.com",
+    "accept": "*/*",
+    "accept-encoding": "gzip, deflate",
+    "cache-control": "no-cache",
+    "cookie": "sails.sid=s%3AcTbadPltX_A_nHkwTUZ3wENmVScId_mc.R6TqTL5G2sdh5gUAIq%2FeQjXoflW55PF3RjbRHBwtIUA",
+    "postman-token": "61898fbb-ae42-477f-a582-a955048ecaca",
+    "user-agent": "PostmanRuntime/3.0.11-hotfix.2",
+    "x-forwarded-port": "443",
+    "x-forwarded-proto": "https"
+  },
+  "url": "https://postman-echo.com/get?foo1=bar1&foo2=bar2"
+}
+```
 
 
 
