@@ -234,7 +234,8 @@ E o motivo foi este:
 java.lang.AssertionError: 1 expectation failed.
 JSON path args.foo1 doesn't match.
 Expected: a string containing "bar123"
-  Actual: bar1```
+  Actual: bar1
+```
 
 Passamos a String "bar123" mas a String contida na chave args.foo1 é "bar1", logo nosso teste não passou. :)
 
@@ -247,6 +248,7 @@ A parte que mais gosto da ferramenta é a possíbilidade de escrever os testes d
 
 
 
+### Links e Referências:
 
 
 Download Postman
@@ -260,3 +262,10 @@ http://blog.getpostman.com/2017/10/25/writing-tests-in-postman/
 
 Rest Status Code
 http://www.restapitutorial.com/httpstatuscodes.html
+
+Hamcrest Validations
+https://code.google.com/archive/p/hamcrest/wikis/Tutorial.wiki
+
+RestAssured Usage Guide
+https://github.com/rest-assured/rest-assured/wiki/Usage
+
