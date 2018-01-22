@@ -174,6 +174,7 @@ Nota: Todas as configurações que precisamos fazer antes de enviar o nosso requ
 	}
 
 5º Passo: Aqui já cuidamos de todos os pré requisitos para que o nosso request seja enviado, vamos então propriamente enviar a nossa requisição para o endereço definido:
+Nota: O método when() é onde definimos a nossa ação propriamente - (Quando eu realizar um GET na uriBase) [...]
 
 ```
 given()
@@ -183,6 +184,31 @@ given()
 		.when()
 			.get(uriBase)
 ```
+Passo 6: No passo 5 enviamos o request para nossa URI e nesse momento temos o retorno dela, então (then()) queremos validar algumas coisas que voltaram nesse response, aqui entra a parte de validações que citei lá em cima, que fariamos:
+
+ 
+
+
+	@Test
+	public void Teste() {
+
+		String uriBase = "https://postman-echo.com/get";
+
+		given()
+			.relaxedHTTPSValidation()
+			.param("foo1", "bar1")
+			.param("foo2", "bar2")
+		.when()
+			.get(uriBase)
+		.then()
+			.statusCode(200) // O status http retornado foi 200
+			.contentType(ContentType.JSON) // O respose foi retornado no formato JSON
+			.body("headers.host", is("postman-echo.com")) // A chave "host" possui exatamente o valor "postman-echo.com"
+			.body("args.foo1", containsString("bar")); //A chave "foo1" contém o valor "bar"
+		
+	}
+
+
 
 Vou colocar aqui o método de teste completo e explicar o que cada parte do código faz
 
@@ -196,7 +222,7 @@ Vou colocar aqui o método de teste completo e explicar o que cada parte do cód
 			.param("foo1", "bar1")
 			.param("foo2", "bar2")
 		.when()
-                        // Aqui estou dizendo que vou utilizar o método GET para acessar o endereço salvo nessa //variavel uriBase
+                        // Aqui estou dizendo que vou utilizar o método GET para acessar o endereço salvo na variavel uriBase
 			.get(uriBase);
 		
 		
