@@ -69,8 +69,7 @@ Nota: A última versão de cada dependência pode ser encontrada [AQUI](https://
 Imports:
 ```
 import static io.restassured.RestAssured.*;
-import io.restassured.RestAssured;
-import io.restassured.response.Response;
+import io.restassured.http.ContentType;
 import static org.hamcrest.Matchers.*;
 import org.junit.Test;
 ```
