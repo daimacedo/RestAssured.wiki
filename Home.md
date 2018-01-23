@@ -83,7 +83,7 @@ URI: https://postman-echo.com/get?foo1=bar1&foo2=bar2
 
 Algumas premissas são importantes e devemos nos atentar a elas antes de iniciarmos nosso teste:
 
-1- Nosso request será feito através do método GET (Vamos recuperar os recursos existente no servidor)
+1- Nosso request será feito através do método GET (Vamos recuperar os recursos existentes no servidor)
 
 2- Essa URI possui parametros que são setados logo após o "?", esses parametros são **foo1=bar1&foo2=bar2**, onde "foo1" é nosso primeiro parametro com valor "bar1" e "foo2" é nosso segundo parametro com valor "bar2"
 
