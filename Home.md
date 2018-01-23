@@ -77,7 +77,7 @@ import org.junit.Test;
 
 Para o nosso teste vamos utilizar uma API que o postman disponibiliza [aqui](https://docs.postman-echo.com/).
 
-Automatizaremos uma API de GET, mas nesse mesmo link tem várias outras APIs que podemos utilizar para brincar com os demais métodos HTTP. (GET,POST,PUT,DELETE,etc)
+Automatizaremos uma API de GET, mas nesse mesmo link tem várias outras APIs que podemos utilizar para brincar com os demais métodos HTTP. (GET, POST, PUT, DELETE, etc)
 
 URI: https://postman-echo.com/get?foo1=bar1&foo2=bar2
 
