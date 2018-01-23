@@ -209,7 +209,7 @@ Passo 6: No passo 5 enviamos o request para nossa URI e nesse momento temos o re
 	}
 
 
-Se pararmos para analisar as duas ultimas validações ```.body("headers.host", is("postman-echo.com"))``` e ```.body("args.foo1", containsString("bar"));``` vamos perceber que na primeira utilizamos a verificação is("postman-echo.com") que garante que o valor da chave **"headers.host"** é exatamente **"postman-echo.com"**
+Se pararmos para analisar as duas ultimas validações ```.body("headers.host", is("postman-echo.com"))``` e ```.body("args.foo1", containsString("bar"));``` vamos perceber que na primeira utilizamos a verificação is("postman-echo.com") que garante que o valor da chave **"headers.host"** é exatamente **"postman-echo.com"**.
 
 A segunda validação garante que a chave **"args.foo1"** possui a String **"bar"**, o retorno exato da chave **"args.foo1"** foi **"bar1"**, porém o metodo containsString(<String>) valida que o valor "bar1" possui a String "bar", sendo isso verdadeiro o teste passa.
 
